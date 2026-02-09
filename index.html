@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Website</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1 id="typing"></h1>
+
+    <img src="https://i.ibb.co.com/HLWK68FG/IMG-0734.jpg" class="profile-img" alt="Profile">
+
+    <p class="caption">Personal website — Learning, Growing, Improving</p>
+
+    <h2 class="reveal">About Me</h2>
+    <p class="reveal">
+      Aku adalah seorang pemula di bidang web development yang sedang membangun skill front-end.
+      Website ini menjadi bagian dari proses belajarku.
+    </p>
+
+    <h2 class="reveal">My Skills</h2>
+    <ul class="reveal">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+    </ul>
+    <button class="button" id="contactButton">CONTACT ME</button>
+   <h2 class="contact-title reveal" id="contact">Contact Me</h2>
+   <p class="ig-link reveal">
+  Instagram:
+  <a href="https://www.instagram.com/kyyboiii12" target="_blank">
+    @kyyboiii12
+  </a>
+</p>
+    <form id="contactForm" action="https://formspree.io/f/mdalkzva" method="POST">
+      <input type="text" name="name" placeholder="Nama" required />
+      <input type="email" name="email" placeholder="Email" required />
+      <textarea name="message" placeholder="Pesan" rows="4" required></textarea>
+      <button type="submit" class="button">KIRIM</button>
+    </form>
+
+    <p id="formStatus"></p>
+
+    <footer>© <span id="year"></span> My first website</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
